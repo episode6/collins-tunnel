@@ -1,6 +1,6 @@
 # collins-tunnel
 
-An optional WireGuard tunnel for [Collins](https://github.com/episode6/collins): it will let a paired computer reach a Collins service through one UDP port that does not answer strangers, with no root, no TUN device and no system VPN.
+An optional WireGuard client for the apps of [Collins](https://github.com/episode6/collins): it will carry a Collins connection's ssh through a WireGuard server you already run, using an ordinary client config, with no root, no TUN device and no system VPN. It is a client only and does not run or manage a WireGuard server.
 
 Nothing is built yet.
 
